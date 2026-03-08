@@ -1,0 +1,40 @@
+# Ignore compiled Python files
+*.pyc
+
+# Ignore trained model files
+*.h5      # Keras/TensorFlow models
+*.pt      # PyTorch models
+*.pth     # PyTorch model checkpoints
+*.pkl     # Python pickled objects
+*.joblib  # sklearn/pickle alternative
+knowledge_engine/store.pkl
+knowledge_engine/sources_mapping.pkl
+regime_model.pkl
+bayesian_ensemble.pth
+models/
+#ignore credentials
+patterns.json
+config.yaml
+documents/
+in_progress.json
+trade_learning_db.json
+processed_files.json
+performance_log.json
+.env
+
+# Ignore datasets / debug files
+training_data_debug.csv
+
+# Ignore images
+*.jpg
+*.jpeg
+*.png
+
+# Ignore PDFs
+*.pdf
+
+#ignore logs
+*.log
+
+#ignore faiss
+*.faiss
