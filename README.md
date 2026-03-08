@@ -1,0 +1,2 @@
+# AI-trades
+Ongoing project 
